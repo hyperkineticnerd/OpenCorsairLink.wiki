@@ -1,0 +1,28 @@
+# Ubuntu
+
+## Install Dependencies
+```
+cd ~
+sudo apt-get qmake5  install autotools-dev autoconf automake libtool git qt5-default
+git clone https://github.com/signal11/hidapi.git
+cd ~/hidapi
+./bootstrap
+./configure
+make
+sudo make install
+```
+
+## Install and compile the software
+```
+git clone https://github.com/audiohacked/OpenCorsairLink.git
+cd OpenCorsairLink
+qmake OpenCorsairLink.pro
+make
+sudo ldconfig
+```
+## Run it
+```
+./OpenCorsairLinkGui
+```
+```
+
