@@ -24,5 +24,3 @@ sudo ldconfig
 ```
 ./OpenCorsairLinkGui
 ```
-```
-
