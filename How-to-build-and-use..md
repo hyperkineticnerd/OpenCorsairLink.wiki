@@ -22,5 +22,5 @@ sudo ldconfig
 ```
 ## Run it
 ```
-./OpenCorsairLinkGui
+sudo ./OpenCorsairLinkGui
 ```
