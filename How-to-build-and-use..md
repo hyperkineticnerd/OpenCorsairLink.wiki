@@ -23,4 +23,6 @@ sudo ldconfig
 ## Run it
 ```
 sudo ./OpenCorsairLinkGui
+or
+sudo ./OpenCorsairLinkCli --help
 ```
