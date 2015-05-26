@@ -18,7 +18,7 @@ sudo make install
 ```
 cd ~
 sudo apt-get install pkg-config libusb-dev autotools-dev autoconf automake libtool
-git clone https://github.com/signal11/hidapi.git
+git clone  --recursive https://github.com/signal11/hidapi.git
 cd ~/hidapi
 ./bootstrap
 ./configure
@@ -28,7 +28,7 @@ sudo make install
 
 ## Install and compile the software
 ```
-git clone https://github.com/audiohacked/OpenCorsairLink.git
+git clone  --recursive https://github.com/audiohacked/OpenCorsairLink.git
 cd OpenCorsairLink
 qmake OpenCorsairLink.pro
 make
