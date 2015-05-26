@@ -18,7 +18,7 @@ sudo make install
 ```
 cd ~
 sudo apt-get install pkg-config libusb-dev autotools-dev autoconf automake libtool
-git clone  --recursive https://github.com/signal11/hidapi.git
+git clone https://github.com/signal11/hidapi.git
 cd ~/hidapi
 ./bootstrap
 ./configure
