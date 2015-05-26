@@ -12,6 +12,20 @@ make
 sudo make install
 ```
 
+#Debian
+
+## Install Dependencies
+```
+cd ~
+sudo apt-get install pkg-config libusb-dev autotools-dev autoconf automake libtool
+git clone https://github.com/signal11/hidapi.git
+cd ~/hidapi
+./bootstrap
+./configure
+make
+sudo make install
+```
+
 ## Install and compile the software
 ```
 git clone https://github.com/audiohacked/OpenCorsairLink.git
