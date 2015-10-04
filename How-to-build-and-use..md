@@ -3,7 +3,7 @@
 ## Install Dependencies
 ```
 cd ~
-sudo apt-get qmake5  install autotools-dev autoconf automake libtool git qt5-default
+sudo apt-get install qmake5 autotools-dev autoconf automake libtool git qt5-default
 git clone https://github.com/signal11/hidapi.git
 cd ~/hidapi
 ./bootstrap
