@@ -58,7 +58,7 @@ PsuRm850i = 0x1c0c
 ```
 
 CoolIT Protocol usage:
-````
+```
 H80 = OldWorldCoolingNode
 CoolingNode = OldWorldCoolingNode
 LightingNode = OldWorldLightingNode
@@ -73,7 +73,7 @@ H110i = Modern
 ```
 
 Asustek Pro Commands:
-````
+```
 SetPumpSpeed = 0x30,
 GetPumpSpeed = 0x31,
 SetPumpMode = 0x32,
