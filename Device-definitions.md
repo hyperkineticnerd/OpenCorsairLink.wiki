@@ -69,10 +69,10 @@ Whiptail = Modern
 H100iGT = Modern
 H110iGT = Modern
 H110i = Modern
+
 ```
 
 Asustek Pro Commands:
-
 ```
 SetPumpSpeed = 0x30,
 GetPumpSpeed = 0x31,
